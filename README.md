@@ -7,6 +7,12 @@
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/channels/@me) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/i_am_dipan24_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/dipan-roy-aa6316385) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dipanr705@gmail.com)
 
+## ✨ Live Web App
+
+**Living ASCII Studio** — Upload any photo or selfie to turn it into an interactive, animated ASCII portrait right in your browser:
+
+[![Open Living ASCII Studio](https://img.shields.io/badge/Live_Website-Open_Studio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=black)](https://dipanr705-12.github.io/living-ascii-studio/) [![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dipanr705-12/living-ascii-studio)
+
 ## 💸 Support My Work 🤝
 
 If you've found my content helpful — tutorials, code, or videos — and want to say **thanks**, here are a few ways to support 💖:
